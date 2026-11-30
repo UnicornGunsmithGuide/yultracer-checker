@@ -26,7 +26,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/YiSPOfwIdedksgLeQ">
+  <a href="https://share.google/3uZXcOLnLle1CxJpM">
     <img src="https://img.shields.io/badge/⬇️%20DOWNLOAD%20TRACER%20CHECKER-4527A0?style=for-the-badge&logo=google&labelColor=1A1A2E&color=7E57C2" alt="Download Tracer Checker" />
   </a>
 </div>
@@ -251,7 +251,7 @@ Yes — local node traces are supported.
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/YiSPOfwIdedksgLeQ">
+  <a href="https://share.google/3uZXcOLnLle1CxJpM">
     <img src="https://img.shields.io/badge/🚀%20GET%20TRACER%20CHECKER-4527A0?style=for-the-badge&logo=google&labelColor=1A1A2E&color=7E57C2" alt="Get Tracer Checker" />
   </a>
 </div>
@@ -272,7 +272,7 @@ Yes — local node traces are supported.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/YiSPOfwIdedksgLeQ">
+  <a href="https://share.google/3uZXcOLnLle1CxJpM">
     <img src="https://img.shields.io/badge/⬇️%20START%20FREE%20CHECK-4527A0?style=for-the-badge&logo=google&labelColor=1A1A2E&color=7E57C2" alt="Start Free Check" />
   </a>
 </div>
